@@ -1,0 +1,173 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+
+.game-container {
+    display: flex;
+    gap: 30px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.side-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 200px;
+}
+
+.side-panel h1 {
+    font-size: 24px;
+    text-align: center;
+    color: #00d4ff;
+    text-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+}
+
+.info-box {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.info-box div {
+    margin: 8px 0;
+    font-size: 16px;
+}
+
+.info-box span {
+    color: #ffd700;
+    font-weight: bold;
+}
+
+.next-piece {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.next-piece .label {
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #aaa;
+}
+
+#nextCanvas {
+    background: #0a0a0a;
+    border-radius: 5px;
+}
+
+.controls-info {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 13px;
+}
+
+.controls-info h3 {
+    margin-bottom: 10px;
+    color: #00d4ff;
+}
+
+.controls-info p {
+    margin: 5px 0;
+    color: #ccc;
+}
+
+.btn {
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.game-board {
+    position: relative;
+}
+
+#gameCanvas {
+    background: #0a0a0a;
+    border: 3px solid #333;
+    border-radius: 5px;
+    box-shadow: 0 0 20px rgba(0, 212, 255, 0.2);
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.85);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+}
+
+.overlay-content {
+    text-align: center;
+}
+
+.overlay-content h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    color: #ff4757;
+}
+
+.overlay-content p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* 移动端适配 */
+@media (max-width: 600px) {
+    .game-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .side-panel {
+        min-width: auto;
+        align-items: center;
+    }
+    
+    #gameCanvas {
+        width: 250px;
+        height: 500px;
+    }
+}
